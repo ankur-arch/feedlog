@@ -11,6 +11,9 @@ Bring your own Postgres. Vercel Blob is optional for file uploads.
   internet. Vercel partners with [Neon](https://vercel.com/marketplace/neon)
   and [Supabase](https://vercel.com/marketplace/supabase) for one-click
   Postgres — either works well. Self-hosted Postgres also fine.
+  [Prisma Postgres](https://www.prisma.io/postgres) works too if you use its
+  direct connection string (host `db.prisma.io`). Its pooled host rejects the
+  `statement_timeout` connection option that the inbox and AI agent set.
 - A **Vercel Blob store** if you want file uploads on feedback posts.
 
 ## One-click deploy
